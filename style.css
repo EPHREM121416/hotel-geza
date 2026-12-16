@@ -308,3 +308,102 @@ footer .student-info {
         width: 100%;
     }
 }
+/* RESTAURANT MENU */
+
+.menu-section {
+    background-color: #fffaf0;
+    padding: 60px 8%;
+    font-family: Arial, sans-serif;
+}
+
+.menu-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.menu-heading h1 {
+    color: #8b4513;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.menu-heading p {
+    color: #666;
+    font-size: 17px;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.menu-category {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    border-top: 4px solid #b8860b;
+}
+
+.menu-category h2 {
+    color: #8b4513;
+    font-size: 22px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 12px;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px dashed #ccc;
+    font-size: 15px;
+    color: #333;
+}
+
+.menu-item span:last-child {
+    color: #a0522d;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.menu-item:hover {
+    color: #b8860b;
+}
+
+.menu-footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 18px;
+    color: #8b4513;
+    font-weight: bold;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .menu-container {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-heading h1 {
+        font-size: 27px;
+    }
+
+    .menu-section {
+        padding: 40px 5%;
+    }
+
+    .menu-category {
+        padding: 18px;
+    }
+
+    .menu-item {
+        font-size: 14px;
+    }
+}
