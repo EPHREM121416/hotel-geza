@@ -226,3 +226,85 @@ footer .student-info {
         font-size: 16px;
     }
 }
+
+/* ROOM BOOKING FORM */
+
+.booking-container {
+    background-color: white;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+.booking-container h1 {
+    text-align: center;
+    color: #173d35;
+    margin-bottom: 10px;
+}
+
+.booking-container .booking-description {
+    text-align: center;
+    color: gray;
+    margin-bottom: 25px;
+}
+
+.booking-container label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.booking-container input,
+.booking-container select,
+.booking-container textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.booking-container .date-group {
+    display: flex;
+    gap: 15px;
+}
+
+.booking-container .date-group div {
+    width: 50%;
+}
+
+.booking-container button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background-color: #173d35;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.booking-container button:hover {
+    background-color: #286b5c;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 500px) {
+    .booking-container {
+        padding: 20px;
+        margin: 20px 10px;
+    }
+
+    .booking-container .date-group {
+        flex-direction: column;
+    }
+
+    .booking-container .date-group div {
+        width: 100%;
+    }
+}
