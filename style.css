@@ -50,7 +50,7 @@ nav a:hover {
     min-height: 480px;
     background:
     linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
-    url("image/GG@\ pic.webp")
+    url("GG@\ pic.webp")
     center/cover no-repeat;
 
     display: flex;
