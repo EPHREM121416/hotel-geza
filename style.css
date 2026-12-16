@@ -407,3 +407,76 @@ footer .student-info {
         font-size: 14px;
     }
 }
+/* ORDER FORM */
+
+.order-section {
+    background-color: #fffaf0;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.order-section h1 {
+    color: #8b4513;
+    font-size: 32px;
+}
+
+.order-section p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.order-form {
+    background: white;
+    max-width: 500px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.order-form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    color: #5c3317;
+    font-weight: bold;
+}
+
+.order-form input,
+.order-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.order-form button {
+    width: 100%;
+    background-color: #8b4513;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 25px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.order-form button:hover {
+    background-color: #b8860b;
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 600px) {
+    .order-form {
+        padding: 20px;
+    }
+
+    .order-section h1 {
+        font-size: 26px;
+    }
+}
